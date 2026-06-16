@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #659157;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    /* background-image: url(snake.avif);
+    background-size: 100% 100%; */
+    height: 100vh;
+}
+
+.gameContainer {
+    background-color: #b3c6a1;
+    /* min-height: 70vh;
+    min-width: 70vh; cant use this coz we mention them in canvas*/
+    border: 5px solid black;
+}
+
+#scoreText {
+    margin-top: 1rem;
+    font-size: 3rem;
+}
+
+#resetBtn {
+    font-weight: bold;
+    background-color: #b3c6a1;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+#startBtn {
+    font-weight: bold;
+    background-color: #b3c6a1;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+    font-size: 1rem;
+    padding: 1rem;
+    border-radius: 1rem;
+    cursor: pointer;
+}
+
+.highScore{
+    position: fixed;
+    bottom: 0rem;
+    right: 1rem;
+    font-size: 2rem;
+    font-weight: bold;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
